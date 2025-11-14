@@ -87,7 +87,7 @@ The model is a multi-component deep learning architecture trained end-to-end to 
 ---
 
 ## 👤 Contributor
-- **Ravish Kumar** (B23ME1053)
+- **Vaibhav Dwivedi** (B23ME1079)
 
 ---
 # Model sample
